@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+int arr[50]={10,20,30,40,50};
+int *ptr=arr;
+printf("fisrt element:%d\n",*(ptr));
+printf("second element:%d\n",*(ptr+1));
+printf("thrid element:%d\n",*(ptr+2));
+printf("fourth element:%d\n",*(ptr+3));
+printf("fifth element:%d\n",*(ptr+4));
+return 0;
+}
